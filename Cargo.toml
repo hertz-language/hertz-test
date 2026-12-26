@@ -1,0 +1,14 @@
+[workspace]
+resolver="2"
+members=["crates/hertz-test"]
+[workspace.package]
+version="0.0.1"
+edition="2024"
+license="UNLICENSED"
+repository="https://github.com/hertz-language/hertz-test"
+rust-version="1.85"
+[workspace.lints.rust]
+unsafe_code="forbid"
+[workspace.lints.clippy]
+all="warn"
+pedantic="warn"
